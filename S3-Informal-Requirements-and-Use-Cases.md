@@ -1,4 +1,4 @@
-# Flux Early Delivery (S4 Lite) Informal Requirements and Use Cases
+# S3: Flux Early Delivery Informal Requirements and Use Cases
 
 ***
 As an early delivery milestone for the Flux project, we propose a lightweight version of a Slurm replacement, which is suitable to function as a multi-user, system-level resource manager for a test cluster. Flux-ED will have the following high-level functionality, which is further detailed in the informal requirements and use cases of the pages below:
@@ -22,4 +22,8 @@ Specifically, the following requirements are culled from S4 for Flux-ED:
  * Other job request parameters outside of number of cores
 
 # Requirements and Use Cases
+
+ * ED 1. [System Instance](S3 System Instance Use Cases)
+ * ED 2. [Scheduler](S3 Scheduler Use Cases)
+ 
 
