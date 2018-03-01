@@ -22,7 +22,7 @@ Specifically, the following requirements are culled from S4 for Flux-ED:
 
 # Requirements and Use Cases
 
- 1. [System Instance](S3-System-Instance-Use-Cases.md)
+ * [[**S3.1**: System Instance|S3 System Instance Use Cases]]
  2. [Scheduler](S3-Scheduler-Use-Cases.md)
  
 
