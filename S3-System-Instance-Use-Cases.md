@@ -18,7 +18,7 @@
 
 * ED 1.3: **System Instance Default Connector** \
   A Flux command executed on a system with a system instance will by default
-  use a connector to the system instance
+  use a connector to the system instance.
   - Implementation: \
   If no `FLUX_URI` set in environment, `flux`(1) command uses default system
   configuration (from `/etc/flux/conf.d/*.toml`?) to open standard default
@@ -45,14 +45,9 @@
   similarly leverage network resiliency to remain available after internal
   node/broker loss.
 
-* ED 1.6: **System Instance Resource Monitoring** \
-  System instance will ensure configured resources are available by
-  monitoring *nodes* as they become available and go down. This information
-  will be presented to users and admins via a query tool.
-  Implementation: \
-  Flux system instance will leverage broker "liveness" monitoring to associate
-  brokers that are alive with the availability of resources under the broker's
-  control. In Flux-ED brokers will be associated with a single node, and the
-  resource subsystem will monitor broker liveness and mark resources up as
-  brokers become live, and down if they go down.
+* ED 1.6: **System Instance Broker Monitoring** \
+  System instance will monitor and report broker ranks going up/down and
+  generate events and liveness status query capability.
+  - Implementation: :warning: \
+  TBD
 
